@@ -43,12 +43,12 @@ I enjoy building useful products, learning new technologies, and working with ot
   </tr>
   <tr>
     <td colspan="2">
-      <h3 align="center">EduTrack</h3>
+      <h3 align="center">Gang</h3>
       <p align="center">
-        A team-built educational tracking application developed as a collaborative project.
+        A sports court booking platform that helps players discover courts and book their games.
       </p>
-      <p align="center"><strong>JavaScript</strong></p>
-      <p align="center"><a href="https://github.com/ahmadmeshaal/EduTrack">View Repository</a></p>
+      <p align="center"><strong>Laravel · PHP · MySQL · JavaScript</strong></p>
+      <p align="center"><a href="https://github.com/ahmadmeshaal/Gang">View Repository</a></p>
     </td>
   </tr>
 </table>
